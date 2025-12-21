@@ -7,13 +7,13 @@ class Punkt < Formula
     # macOS on Intel (amd64/x86_64)
     if Hardware::CPU.intel?
       url "https://github.com/anson-ryea/punkt/releases/download/v0.1.1/punkt-v0.1.1-amd64-macos.tar.gz"
-      sha256 "7bf2ae21513f2fedadae2cf473b34f4ab4976a1864cda8277e7363a5ada9ab80"
+      sha256 "fa3fa70c3ba78ec31892ce97c5f95e6623550368ea5191aa44945f797f7ea225"
     end
 
     # macOS on Apple Silicon (arm64)
     if Hardware::CPU.arm?
       url "https://github.com/anson-ryea/punkt/releases/download/v0.1.1/punkt-v0.1.1-arm64-macos.tar.gz"
-      sha256 "c3f80f89c7925ff12b93d0fc58b0d561e2dde05d2ac2c6b3e9623baabbe668f1"
+      sha256 "455f96c2f0ace77a4e7ec6d6f5793c11014fc4660aef7939858d3263648873ff"
     end
   end
 
@@ -21,13 +21,13 @@ class Punkt < Formula
     # Linux on Intel (amd64/x86_64)
     if Hardware::CPU.intel?
       url "https://github.com/anson-ryea/punkt/releases/download/v0.1.1/punkt-v0.1.1-amd64-linux.tar.gz"
-      sha256 "798cb529d5a73e34c30d09944d68019a28d5848a71fbfb6eb677ff9cf163dbbe"
+      sha256 "3f2736bd32d4ec7bd45944f8fde98866265fa453685ea4a55da0ddc433fff889"
     end
 
     # Linux on ARM (arm64)
     if Hardware::CPU.arm?
       url "https://github.com/anson-ryea/punkt/releases/download/v0.1.1/punkt-v0.1.1-arm64-linux.tar.gz"
-      sha256 "cd46dc96ea30640aa41daa054ef7063b760e5b967a3d46ceff8e4cb38d8cc103"
+      sha256 "204958e88914fa738a339ded0379fcd72955b32e1b77336a7820b5876b471f36"
     end
   end
 
